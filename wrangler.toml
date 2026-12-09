@@ -1,0 +1,13 @@
+name = "ehab-studio"
+compatibility_date = "2026-12-09"
+
+# Cloudflare Workers Static Assets — the studio homepage for ehabkhedr.studio
+[assets]
+directory = "./public"
+not_found_handling = "404-page"
+
+# Custom domain: the Cloudflare zone ehabkhedr.studio must be in the same
+# Cloudflare account. Wrangler creates the DNS record on deploy.
+routes = [
+  { pattern = "ehabkhedr.studio", custom_domain = true }
+]
