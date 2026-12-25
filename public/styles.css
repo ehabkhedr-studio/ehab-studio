@@ -50,8 +50,12 @@ body {
 }
 .header-row { display: flex; align-items: center; justify-content: space-between; height: 72px; }
 .wordmark {
+  display: inline-flex; align-items: center; gap: 10px;
   font-family: var(--font-display); font-weight: 400; font-size: 18px;
   color: var(--fg); text-decoration: none; letter-spacing: -0.01em;
+}
+.wordmark-icon {
+  width: 24px; height: 24px; border-radius: 6px; display: block; flex-shrink: 0;
 }
 .site-nav { display: flex; align-items: center; gap: 22px; }
 .site-nav a { color: var(--fg-muted); text-decoration: none; font-size: 15px; font-weight: 500; }
@@ -147,6 +151,16 @@ body {
 }
 .step-card h3 { font-family: var(--font-display); font-weight: 400; font-size: 26px; margin: 0 0 10px; }
 .step-card p { color: var(--fg-muted); font-size: 15.5px; margin: 0; }
+
+/* Services */
+.service-card {
+  background: #fff; border-radius: 24px; padding: 28px;
+  box-shadow: var(--shadow-card);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
+}
+.service-card:hover { box-shadow: var(--shadow-card), var(--shadow-lift); }
+.service-card h3 { font-family: var(--font-display); font-weight: 400; font-size: 24px; line-height: 1.2; margin: 0 0 10px; }
+.service-card p { color: var(--fg-muted); font-size: 15px; margin: 0; }
 
 /* Contact */
 .contact .section-sub { margin-bottom: 32px; }

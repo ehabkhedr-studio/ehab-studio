@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ek-spectral" x1="41" y1="31.5" x2="54.5" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff4d4d"/>
+      <stop offset="28%" stop-color="#ffd24d"/>
+      <stop offset="55%" stop-color="#4dff88"/>
+      <stop offset="80%" stop-color="#4db8ff"/>
+      <stop offset="100%" stop-color="#b84dff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0a0a0a"/>
+  <path d="M10 12H29V19H17V28.5H26.5V35.5H17V45H29V52H10V12Z" fill="#ffffff"/>
+  <rect x="34" y="12" width="7" height="40" fill="#ffffff"/>
+  <polygon points="41,22.5 46.2,12 54.5,12 44.8,31.5 41,31.5" fill="url(#ek-spectral)"/>
+  <polygon points="41,41 41,34.8 45.8,32 54.5,52 46.2,52" fill="#ffffff"/>
+</svg>

@@ -1,86 +1,61 @@
-/* Ehab Khedr Studio — renders the slate and the reveal animations.
-   Data mirrors ehabkhedr.com/studio (single source there; this is the brand front). */
+/* Ehab Khedr Studio — renders the live studio showcase and reveal animations.
+   Every card points directly to a verified public showcase or playable build. */
 
 const projects = [
   {
-    slug: "wear-the-weather",
-    brand: "Pixel Silk",
-    title: "Wear the Weather",
-    format: "Brand film · Ad / Fashion & Apparel",
-    status: "In production",
-    summary: "A wardrobe that answers the city. Launch film for Pixel Silk's first collection of digital style and wardrobe planners.",
-    tools: ["Dreamina AI", "Kling", "ElevenLabs", "Magnific"],
-    hub: "https://ehabkhedr.com/studio/wear-the-weather",
+    slug: "the-last-lighthouse",
+    brand: "Ehab Khedr Studio",
+    title: "The Last Lighthouse",
+    format: "Music film & BTS · 5:10 + 2:40",
+    status: "Submitted",
+    summary: "Original 5:10 AI cinema music video and 2:40 behind-the-scenes documentary built for Chroma Awards Season 2 with custom 3D staging in Blender EEVEE.",
+    tools: ["Blender EEVEE", "ElevenLabs", "Kling AI", "Floyo", "CapCut Pro"],
+    hub: "https://contra.com/p/UlgeqmAF-the-last-lighthouse-5-min-ai-cinema-music-video-and-bts",
+    linkLabel: "Watch on Contra ↗",
   },
   {
-    slug: "the-reel-and-the-real",
-    brand: "Travel with Ehab",
-    title: "The Reel and the Real",
-    format: "Brand short · Ad / Experimental",
-    status: "In production",
-    summary: "A split screen between travel hype and the decision data that replaces it. Illustration only; every number is sourced.",
-    tools: ["Luma", "OpenArt", "ElevenLabs", "CapCut"],
-    hub: "https://ehabkhedr.com/studio/the-reel-and-the-real",
+    slug: "aurelia-vault",
+    brand: "Ehab Khedr Studio",
+    title: "Aurelia Vault",
+    format: "Spec ad & BTS · Luxury Finance (65s)",
+    status: "Submitted",
+    summary: "65-second luxury finance commercial and BTS breakdown pairing PBR 3D modeling in Blender EEVEE with AI motion shots and -14 LUFS broadcast audio.",
+    tools: ["Blender EEVEE", "Hyper3D Rodin", "ElevenLabs", "CapCut Pro", "FFmpeg"],
+    hub: "https://contra.com/p/gOQBlQRR-aurelia-vault-ai-3-d-luxury-finance-spec-ad-and-bts",
+    linkLabel: "Watch on Contra ↗",
   },
   {
-    slug: "it-just-knows",
-    brand: "Spec work",
-    title: "It Just Knows",
-    format: "Spec ad · Automotive (Cars24)",
-    status: "In production",
-    summary: "Three owners, three cities, one car that keeps its history. Built on Cars24's official assets.",
-    tools: ["Kling", "ElevenLabs", "OpenArt", "CapCut"],
-    hub: "https://ehabkhedr.com/studio/it-just-knows",
-  },
-  {
-    slug: "capsule",
-    brand: "Pixel Silk",
-    title: "Capsule",
-    format: "Music film · Music Video",
-    status: "In production",
-    summary: "One model, twelve garments, one original track. A capsule-wardrobe film cut to a tempo map.",
-    tools: ["ElevenMusic", "Alibaba Cloud", "TapNow", "CapCut"],
-    hub: "https://ehabkhedr.com/studio/capsule",
+    slug: "spec-commercial-reel",
+    brand: "Ehab Khedr Studio",
+    title: "Spec Commercial Reel — Cars24 & ORBITA",
+    format: "Spec ads · Automotive & Telecom",
+    status: "Submitted",
+    summary: "Two Chroma Awards Season 2 spec commercials: a 60-second automotive spot (Cars24) and a 45-second satellite telecom spot (ORBITA).",
+    tools: ["Google Flow", "OpenArt", "Hyper3D", "Blender EEVEE", "ElevenLabs"],
+    hub: "https://contra.com/p/W7MkEQsP-spec-commercial-reel-automotive-and-telecom-chroma-s2",
+    linkLabel: "Watch on Contra ↗",
   },
   {
     slug: "refractide",
-    brand: "Ehab Khedr Games",
+    brand: "Ehab Khedr Studio",
     title: "Refractide",
-    format: "Game · Puzzle & Strategy",
-    status: "Built",
-    summary: "A laser-refraction roguelite in the browser. 26 KB, zero external assets, 60 fps.",
-    tools: ["TypeScript", "Canvas 2D", "Web Audio"],
-    hub: "https://ehabkhedr.com/studio/refractide",
+    format: "Playable game & trailer · 26 KB",
+    status: "Live",
+    summary: "Laser-refraction browser roguelite (26 KB, zero external assets, 60 fps) paired with a 37-second launch trailer and gameplay showcase.",
+    tools: ["TypeScript", "Canvas 2D", "Web Audio", "Blender EEVEE", "CapCut Pro"],
+    hub: "https://refractide.ehabkhedr.studio",
+    linkLabel: "Play live build ↗",
   },
   {
-    slug: "how-one-engineer-ships",
-    brand: "Studio",
-    title: "How One Engineer Ships an Award Slate",
-    format: "Behind the scenes",
-    status: "In production",
-    summary: "The pipeline, the costs and the failures behind eight pieces built in one month.",
-    tools: ["CapCut", "ElevenLabs", "VEED"],
-    hub: "https://ehabkhedr.com/studio/how-one-engineer-ships",
-  },
-  {
-    slug: "how-the-music-film-was-made",
-    brand: "Studio",
-    title: "How the Music Film Was Made",
-    format: "Behind the scenes",
-    status: "In production",
-    summary: "From prompt to beat grid: the track's iterations, the discarded shots, the tempo map.",
-    tools: ["ElevenMusic", "CapCut"],
-    hub: "https://ehabkhedr.com/studio/how-the-music-film-was-made",
-  },
-  {
-    slug: "how-refractide-works",
-    brand: "Studio",
-    title: "How Refractide Works",
-    format: "Behind the scenes",
-    status: "In production",
-    summary: "Deterministic ray traversal, Snell-law refraction and procedural audio in 26 kilobytes.",
-    tools: ["CapCut", "ElevenLabs"],
-    hub: "https://ehabkhedr.com/studio/how-refractide-works",
+    slug: "product-launch-demo-films",
+    brand: "Ehab Khedr Studio",
+    title: "Product Launch Demo Films & Vertical Reels",
+    format: "SaaS demos & 9:16 social cuts",
+    status: "Live",
+    summary: "Software product launch walkthrough films (16:9) and vertical short-form social reels (9:16) engineered from one timeline and mastered to -14 LUFS.",
+    tools: ["Remotion", "Blender EEVEE", "CapCut Pro", "FFmpeg", "ElevenLabs"],
+    hub: "https://contra.com/p/mcElMoqr-product-launch-demo-films-and-vertical-social-reels",
+    linkLabel: "Watch on Contra ↗",
   },
 ];
 
@@ -90,6 +65,7 @@ function renderWork() {
   grid.innerHTML = projects
     .map((p) => {
       const tags = p.tools.map((t) => `<span>${t}</span>`).join("");
+      const label = p.linkLabel || "View showcase ↗";
       return `
       <article class="work-card reveal">
         <div class="min-w-0">
@@ -102,7 +78,7 @@ function renderWork() {
           <p class="summary">${p.summary}</p>
           <div class="tool-tags">${tags}</div>
         </div>
-        <a class="card-link" href="${p.hub}" target="_blank" rel="noopener noreferrer">Open hub ↗</a>
+        <a class="card-link" href="${p.hub}" target="_blank" rel="noopener noreferrer">${label}</a>
       </article>`;
     })
     .join("");
