@@ -47,7 +47,7 @@ const projects = [
     brand: "Ehab Khedr Games",
     title: "Refractide",
     format: "Game · Puzzle & Strategy",
-    status: "Built",
+    status: "Live",
     summary: "A laser-refraction roguelite in the browser. 26 KB, zero external assets, 60 fps.",
     tools: ["TypeScript", "Canvas 2D", "Web Audio"],
     hub: "https://ehabkhedr.com/studio/refractide",
