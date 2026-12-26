@@ -3,6 +3,17 @@
 
 const projects = [
   {
+    slug: "coffer-seven",
+    brand: "Ehab Khedr Studio",
+    title: "COFFER SEVEN — AI Micro-Drama & BTS",
+    format: "Vertical micro-drama & BTS · 9:16 (1:02) + 2:00",
+    status: "Live",
+    summary: "9:16 vertical neo-noir thriller micro-drama and 2:00 3D-first BTS breakdown pairing VEED Fabric H3 lip-synced performances with Meshy 6 Lite props, Blender EEVEE staging, Floyo Wan 2.2 motion, and CapCut mastering.",
+    tools: ["VEED Fabric H3", "Meshy 6 Lite", "Blender EEVEE", "Floyo Wan 2.2", "CapCut Pro"],
+    hub: "https://youtu.be/DlqMnNtM4V8",
+    linkLabel: "Watch Episode 1 ↗",
+  },
+  {
     slug: "the-last-lighthouse",
     brand: "Ehab Khedr Studio",
     title: "The Last Lighthouse",
